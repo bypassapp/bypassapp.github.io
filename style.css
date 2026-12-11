@@ -1,0 +1,36 @@
+/* Bypass : asphalte, jaune déviation, capitales larges. Mêmes valeurs que DesignSystem/Theme.swift. */
+:root {
+  --asphalt: #0B0C0E;
+  --tarmac: #17191D;
+  --kerb: #2B2E34;
+  --chalk: #F4F5F6;
+  --fog: #9BA1AB;
+  --signal: #FFD400;
+}
+* { box-sizing: border-box; }
+html { background: var(--asphalt); }
+body {
+  margin: 0;
+  background: var(--asphalt);
+  color: var(--chalk);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+a { color: var(--signal); }
+.wide { font-weight: 900; font-stretch: 125%; text-transform: uppercase; letter-spacing: 0.5px; }
+.brand { display: inline-block; font-size: 24px; color: var(--signal); text-decoration: none; line-height: 1; }
+.lang { float: right; font-size: 14px; color: var(--fog); }
+/* Les titres longs (« CONFIDENTIALITÉ ») passent à la ligne au lieu de déborder sur un téléphone. */
+h1 { font-size: clamp(30px, 9vw, 72px); line-height: 0.95; margin: 48px 0 12px; overflow-wrap: anywhere; }
+h1 span { color: var(--signal); }
+h2 { font-size: 18px; margin: 36px 0 8px; }
+.lead { font-size: 20px; font-weight: 700; }
+.meta { color: var(--fog); font-size: 14px; margin: 0 0 24px; }
+ul.data { padding-left: 20px; }
+.links { list-style: none; padding: 0; margin: 32px 0 0; }
+.links li { border-top: 1px solid var(--kerb); }
+.links li:last-child { border-bottom: 1px solid var(--kerb); }
+.links a { display: block; padding: 16px 0; color: var(--chalk); text-decoration: none; font-size: 22px; }
+.links a::after { content: " →"; color: var(--signal); }
+footer { color: var(--fog); font-size: 14px; margin-top: 64px; }
+footer a { color: var(--fog); }
